@@ -1,0 +1,16 @@
+{
+  "title": "Sales by Category",
+  "data": [
+    { "category": "Electronics", "sales": 4000, "returns": 240 },
+    { "category": "Clothing", "sales": 3000, "returns": 139 },
+    { "category": "Home & Garden", "sales": 2000, "returns": 980 },
+    { "category": "Sports", "sales": 2780, "returns": 390 },
+    { "category": "Books", "sales": 1890, "returns": 480 }
+  ],
+  "xKey": "category",
+  "yKeys": ["sales", "returns"],
+  "colors": {
+    "sales": "hsl(var(--primary))",
+    "returns": "hsl(var(--destructive))"
+  }
+}

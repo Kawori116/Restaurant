@@ -1,0 +1,30 @@
+/**
+ * Stub Page Template
+ *
+ * Used by /implement-section to create placeholder pages
+ * for navigation links detected in components.
+ *
+ * Variables to replace:
+ * - {{PAGE_NAME}} - Human-readable name, e.g., "Dashboard", "User Settings"
+ * - {{ROUTE_PATH}} - URL path, e.g., "/dashboard", "/settings/profile"
+ * - {{COMPONENT_NAME}} - React component name, e.g., "DashboardPage", "UserSettingsPage"
+ */
+
+export function {{COMPONENT_NAME}}() {
+  return (
+    <div className="min-h-screen flex items-center justify-center bg-background">
+      <div className="text-center p-8">
+        <h1 className="text-display-lg text-foreground mb-4">
+          {{PAGE_NAME}}
+        </h1>
+        <p className="text-body text-muted-foreground mb-6">
+          This is a stub page. Replace with actual content.
+        </p>
+        <div className="inline-flex items-center gap-2 text-sm text-muted-foreground bg-muted px-4 py-2 rounded-lg">
+          <span>Route:</span>
+          <code className="font-mono">{{ROUTE_PATH}}</code>
+        </div>
+      </div>
+    </div>
+  );
+}

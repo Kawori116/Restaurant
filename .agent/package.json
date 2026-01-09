@@ -1,0 +1,19 @@
+{
+  "name": "code-review-agent",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "agent": "tsx index.ts",
+    "agent:setup": "tsx setup-runner.ts",
+    "agent:review": "tsx review-agent.ts",
+    "agent:quickstart": "tsx quickstart.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "tsx": "^4.0.0"
+  }
+}

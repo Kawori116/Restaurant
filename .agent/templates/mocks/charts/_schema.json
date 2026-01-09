@@ -1,0 +1,59 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "definitions": {
+    "LineChartData": {
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "data": { "type": "array", "items": { "type": "object" } },
+        "xKey": { "type": "string" },
+        "yKeys": { "type": "array", "items": { "type": "string" } },
+        "colors": { "type": "object" }
+      },
+      "required": ["title", "data", "xKey", "yKeys"]
+    },
+    "BarChartData": {
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "data": { "type": "array", "items": { "type": "object" } },
+        "xKey": { "type": "string" },
+        "yKeys": { "type": "array", "items": { "type": "string" } },
+        "colors": { "type": "object" }
+      },
+      "required": ["title", "data", "xKey", "yKeys"]
+    },
+    "PieChartData": {
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "data": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": { "type": "string" },
+              "value": { "type": "number" },
+              "color": { "type": "string" }
+            }
+          }
+        },
+        "nameKey": { "type": "string" },
+        "valueKey": { "type": "string" }
+      },
+      "required": ["title", "data", "nameKey", "valueKey"]
+    },
+    "AreaChartData": {
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "data": { "type": "array", "items": { "type": "object" } },
+        "xKey": { "type": "string" },
+        "yKeys": { "type": "array", "items": { "type": "string" } },
+        "colors": { "type": "object" },
+        "stacked": { "type": "boolean" }
+      },
+      "required": ["title", "data", "xKey", "yKeys"]
+    }
+  }
+}

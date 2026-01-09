@@ -1,0 +1,26 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "definitions": {
+    "TableData": {
+      "type": "object",
+      "properties": {
+        "items": { "type": "array", "items": { "type": "object" } },
+        "total": { "type": "number" },
+        "columns": { "type": "array", "items": { "$ref": "#/definitions/ColumnDefinition" } }
+      },
+      "required": ["items", "total", "columns"]
+    },
+    "ColumnDefinition": {
+      "type": "object",
+      "properties": {
+        "key": { "type": "string" },
+        "label": { "type": "string" },
+        "sortable": { "type": "boolean" },
+        "filterable": { "type": "boolean" },
+        "type": { "type": "string", "enum": ["string", "number", "date", "currency", "boolean"] },
+        "options": { "type": "array", "items": { "type": "string" } }
+      },
+      "required": ["key", "label"]
+    }
+  }
+}

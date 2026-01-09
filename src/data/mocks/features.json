@@ -1,0 +1,38 @@
+[
+  {
+    "id": "security",
+    "icon": "Shield",
+    "title": "Security-First",
+    "description": "URL whitelist validation, timing-safe comparison, and error sanitization built-in"
+  },
+  {
+    "id": "architecture",
+    "icon": "Package",
+    "title": "Feature Architecture",
+    "description": "Self-contained modules with services, hooks, and types for scalability"
+  },
+  {
+    "id": "stack",
+    "icon": "Zap",
+    "title": "Modern Stack",
+    "description": "React 18, TypeScript, Vite, and Tailwind CSS with design tokens"
+  },
+  {
+    "id": "auth",
+    "icon": "KeyRound",
+    "title": "Authentication",
+    "description": "JWT authentication scaffold with protected routes and role-based access"
+  },
+  {
+    "id": "theme",
+    "icon": "Moon",
+    "title": "Dark Mode",
+    "description": "System preference detection with manual override and smooth transitions"
+  },
+  {
+    "id": "deploy",
+    "icon": "Rocket",
+    "title": "Multi-Platform",
+    "description": "Docker, Vercel, and Netlify deployment configurations included"
+  }
+]

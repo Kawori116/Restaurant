@@ -1,0 +1,34 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "definitions": {
+    "EventsData": {
+      "type": "object",
+      "properties": {
+        "events": { "type": "array", "items": { "$ref": "#/definitions/CalendarEvent" } },
+        "categories": { "type": "array", "items": { "$ref": "#/definitions/EventCategory" } }
+      },
+      "required": ["events", "categories"]
+    },
+    "CalendarEvent": {
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "start": { "type": "string", "format": "date-time" },
+        "end": { "type": "string", "format": "date-time" },
+        "allDay": { "type": "boolean" },
+        "category": { "type": "string" }
+      },
+      "required": ["id", "title", "start", "end"]
+    },
+    "EventCategory": {
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "label": { "type": "string" },
+        "color": { "type": "string" }
+      },
+      "required": ["id", "label"]
+    }
+  }
+}

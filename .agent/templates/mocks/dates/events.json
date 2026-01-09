@@ -1,0 +1,50 @@
+{
+  "events": [
+    {
+      "id": "1",
+      "title": "Team Standup",
+      "start": "2024-03-18T09:00:00",
+      "end": "2024-03-18T09:30:00",
+      "allDay": false,
+      "category": "meeting"
+    },
+    {
+      "id": "2",
+      "title": "Project Deadline",
+      "start": "2024-03-22",
+      "end": "2024-03-22",
+      "allDay": true,
+      "category": "deadline"
+    },
+    {
+      "id": "3",
+      "title": "Team Building",
+      "start": "2024-03-25T14:00:00",
+      "end": "2024-03-25T18:00:00",
+      "allDay": false,
+      "category": "social"
+    },
+    {
+      "id": "4",
+      "title": "Sprint Planning",
+      "start": "2024-03-18T10:00:00",
+      "end": "2024-03-18T12:00:00",
+      "allDay": false,
+      "category": "meeting"
+    },
+    {
+      "id": "5",
+      "title": "Code Review",
+      "start": "2024-03-20T15:00:00",
+      "end": "2024-03-20T16:00:00",
+      "allDay": false,
+      "category": "review"
+    }
+  ],
+  "categories": [
+    { "id": "meeting", "label": "Meeting", "color": "hsl(var(--primary))" },
+    { "id": "deadline", "label": "Deadline", "color": "hsl(var(--destructive))" },
+    { "id": "social", "label": "Social", "color": "hsl(var(--secondary))" },
+    { "id": "review", "label": "Review", "color": "hsl(var(--accent))" }
+  ]
+}

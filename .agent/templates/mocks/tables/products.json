@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "id": "1",
+      "sku": "PRD-001",
+      "name": "Wireless Headphones",
+      "category": "Electronics",
+      "price": 99.99,
+      "stock": 150,
+      "status": "in_stock"
+    },
+    {
+      "id": "2",
+      "sku": "PRD-002",
+      "name": "Running Shoes",
+      "category": "Sports",
+      "price": 129.99,
+      "stock": 75,
+      "status": "in_stock"
+    },
+    {
+      "id": "3",
+      "sku": "PRD-003",
+      "name": "Coffee Maker",
+      "category": "Home & Garden",
+      "price": 49.99,
+      "stock": 0,
+      "status": "out_of_stock"
+    },
+    {
+      "id": "4",
+      "sku": "PRD-004",
+      "name": "Yoga Mat",
+      "category": "Sports",
+      "price": 29.99,
+      "stock": 200,
+      "status": "in_stock"
+    },
+    {
+      "id": "5",
+      "sku": "PRD-005",
+      "name": "Bluetooth Speaker",
+      "category": "Electronics",
+      "price": 79.99,
+      "stock": 25,
+      "status": "low_stock"
+    }
+  ],
+  "total": 250,
+  "columns": [
+    { "key": "sku", "label": "SKU", "sortable": true },
+    { "key": "name", "label": "Product Name", "sortable": true },
+    { "key": "category", "label": "Category", "filterable": true },
+    { "key": "price", "label": "Price", "sortable": true, "type": "currency" },
+    { "key": "stock", "label": "Stock", "sortable": true, "type": "number" },
+    { "key": "status", "label": "Status", "filterable": true }
+  ]
+}

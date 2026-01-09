@@ -1,0 +1,8 @@
+{
+  "items": [
+    { "id": "1", "name": "Example Item 1" },
+    { "id": "2", "name": "Example Item 2" },
+    { "id": "3", "name": "Example Item 3" }
+  ],
+  "total": 3
+}

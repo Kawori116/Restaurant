@@ -1,0 +1,11 @@
+{
+  "id": "1",
+  "title": "Getting Started with React",
+  "content": "<h2>Introduction</h2><p>Welcome to this comprehensive guide on getting started with React.</p><h3>Prerequisites</h3><ul><li>Basic JavaScript knowledge</li><li>Node.js installed</li></ul><h3>Setting Up</h3><p>First, create a new React project using Vite:</p><pre><code>npm create vite@latest my-app -- --template react-ts</code></pre>",
+  "excerpt": "A comprehensive guide to getting started with React development.",
+  "author": { "id": "1", "name": "Jane Smith" },
+  "tags": ["react", "javascript", "tutorial"],
+  "status": "published",
+  "createdAt": "2024-01-15T10:30:00Z",
+  "updatedAt": "2024-01-16T14:20:00Z"
+}

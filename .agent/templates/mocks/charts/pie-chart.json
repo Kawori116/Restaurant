@@ -1,0 +1,12 @@
+{
+  "title": "Traffic Sources",
+  "data": [
+    { "name": "Direct", "value": 400, "color": "hsl(var(--primary))" },
+    { "name": "Organic Search", "value": 300, "color": "hsl(var(--secondary))" },
+    { "name": "Referral", "value": 200, "color": "hsl(var(--accent))" },
+    { "name": "Social Media", "value": 150, "color": "hsl(var(--muted))" },
+    { "name": "Email", "value": 100, "color": "hsl(var(--card))" }
+  ],
+  "nameKey": "name",
+  "valueKey": "value"
+}

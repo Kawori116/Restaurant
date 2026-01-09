@@ -1,0 +1,17 @@
+{
+  "title": "Monthly Revenue",
+  "data": [
+    { "month": "Jan", "value": 4000, "target": 3500 },
+    { "month": "Feb", "value": 3000, "target": 3500 },
+    { "month": "Mar", "value": 5000, "target": 4000 },
+    { "month": "Apr", "value": 4500, "target": 4000 },
+    { "month": "May", "value": 6000, "target": 4500 },
+    { "month": "Jun", "value": 5500, "target": 5000 }
+  ],
+  "xKey": "month",
+  "yKeys": ["value", "target"],
+  "colors": {
+    "value": "hsl(var(--primary))",
+    "target": "hsl(var(--muted-foreground))"
+  }
+}

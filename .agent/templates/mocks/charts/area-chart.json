@@ -1,0 +1,18 @@
+{
+  "title": "User Growth",
+  "data": [
+    { "date": "2024-01", "users": 1000, "activeUsers": 800 },
+    { "date": "2024-02", "users": 1500, "activeUsers": 1200 },
+    { "date": "2024-03", "users": 2200, "activeUsers": 1800 },
+    { "date": "2024-04", "users": 3100, "activeUsers": 2500 },
+    { "date": "2024-05", "users": 4000, "activeUsers": 3200 },
+    { "date": "2024-06", "users": 5200, "activeUsers": 4100 }
+  ],
+  "xKey": "date",
+  "yKeys": ["users", "activeUsers"],
+  "colors": {
+    "users": "hsl(var(--primary))",
+    "activeUsers": "hsl(var(--primary) / 0.5)"
+  },
+  "stacked": false
+}
